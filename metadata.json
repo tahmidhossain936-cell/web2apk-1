@@ -1,0 +1,6 @@
+{
+  "name": "Web2APK",
+  "description": "Convert HTML, CSS, JavaScript projects and website URLs into signed Android APK and AAB packages on device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
